@@ -4,13 +4,30 @@
 
 const VibeFrag = {
 
+  /* Make data text safe to place inside HTML */
+  esc(value) {
+    return String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  },
+
+  /* Allow only web links (http, https or site-relative) */
+  safeUrl(value) {
+    const url = String(value ?? '').trim();
+    if (!url) return '';
+    try {
+      const { protocol } = new URL(url, window.location.href);
+      return protocol === 'http:' || protocol === 'https:' ? this.esc(url) : '';
+    } catch (e) {
+      return '';
+    }
+  },
+
   /* Render a single fragrance card from a release object */
   renderCard(frag) {
     const catLabel = { M: 'Masculine', F: 'Feminine', U: 'Unisex' };
     const notes = frag.notes || {};
-    const top    = (notes.top    || []).join(' · ');
-    const middle = (notes.middle || notes.mid || []).join(' · ');
-    const base   = (notes.base   || []).join(' · ');
+    const top    = this.esc((notes.top    || []).join(' · '));
+    const middle = this.esc((notes.middle || notes.mid || []).join(' · '));
+    const base   = this.esc((notes.base   || []).join(' · '));
 
     const notesHTML = `
       <div class="frag-card__notes">
@@ -19,23 +36,24 @@ const VibeFrag = {
         ${base   ? `<div class="frag-card__note-row"><span class="frag-card__note-label">Base</span><span class="frag-card__note-text">${base}</span></div>` : ''}
       </div>`;
 
-    const released = frag.released ? `<span class="frag-card__date">${this.formatDate(frag.released)}</span>` : '';
-    const link = frag.blog_url
-      ? `<a href="${frag.blog_url}" class="frag-card__link">View ›</a>`
-      : frag.view_url
-        ? `<a href="${frag.view_url}" target="_blank" rel="noopener" class="frag-card__link">View ›</a>`
-        : frag.source_url
-          ? `<a href="${frag.source_url}" target="_blank" rel="noopener" class="frag-card__link">View ›</a>`
-          : '';
+    const released = frag.released ? `<span class="frag-card__date">${this.esc(this.formatDate(frag.released))}</span>` : '';
+    const blogUrl   = this.safeUrl(frag.blog_url);
+    const outsideUrl = this.safeUrl(frag.view_url) || this.safeUrl(frag.source_url);
+    const link = blogUrl
+      ? `<a href="${blogUrl}" class="frag-card__link">View ›</a>`
+      : outsideUrl
+        ? `<a href="${outsideUrl}" target="_blank" rel="noopener" class="frag-card__link">View ›</a>`
+        : '';
+    const category = this.esc(frag.category || 'U');
 
     return `
-      <article class="frag-card" data-house="${(frag.house || '').toLowerCase()}" data-category="${frag.category || 'U'}" data-family="${(frag.family || '').toLowerCase()}">
+      <article class="frag-card" data-house="${this.esc((frag.house || '').toLowerCase())}" data-category="${category}" data-family="${this.esc((frag.family || '').toLowerCase())}">
         <div class="frag-card__header">
-          <span class="frag-card__house">${frag.house || ''}</span>
-          <span class="frag-card__category frag-card__category--${frag.category || 'U'}">${catLabel[frag.category] || 'Unisex'}</span>
+          <span class="frag-card__house">${this.esc(frag.house)}</span>
+          <span class="frag-card__category frag-card__category--${category}">${catLabel[frag.category] || 'Unisex'}</span>
         </div>
-        <h3 class="frag-card__name">${frag.name}</h3>
-        ${frag.family ? `<div class="frag-card__family">${frag.family}</div>` : ''}
+        <h3 class="frag-card__name">${this.esc(frag.name)}</h3>
+        ${frag.family ? `<div class="frag-card__family">${this.esc(frag.family)}</div>` : ''}
         ${notesHTML}
         <div class="frag-card__footer">
           ${released}

@@ -892,8 +892,8 @@
     if (hData && hData.houses && housesEl) {
       housesEl.innerHTML = hData.houses.map(h => `
         <a href="houses/?house=${encodeURIComponent(h.name)}" class="house-card">
-          <div class="house-card__tier">${h.tier}</div>
-          <div class="house-card__name">${h.name}</div>
+          <div class="house-card__tier">${VibeFrag.esc(h.tier)}</div>
+          <div class="house-card__name">${VibeFrag.esc(h.name)}</div>
         </a>`).join('');
     } else if (housesEl) {
       housesEl.innerHTML = '<div class="loading">No houses found.</div>';

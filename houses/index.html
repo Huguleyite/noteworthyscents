@@ -294,9 +294,9 @@
     const grid = document.getElementById('houses-grid');
     if (list.length === 0) { grid.innerHTML = '<div class="empty-state"><p>No houses found.</p></div>'; return; }
     grid.innerHTML = list.map(h => `
-      <button class="house-card${activeHouse === h.name ? ' active' : ''}" data-house="${h.name}" onclick="selectHouse('${h.name.replace(/'/g,"\\'")}')">
-        <div class="house-card__tier">${h.tier}</div>
-        <div class="house-card__name">${h.name}</div>
+      <button class="house-card${activeHouse === h.name ? ' active' : ''}" data-house="${VibeFrag.esc(h.name)}" onclick="selectHouse(this.dataset.house)">
+        <div class="house-card__tier">${VibeFrag.esc(h.tier)}</div>
+        <div class="house-card__name">${VibeFrag.esc(h.name)}</div>
       </button>`).join('');
   }
 
