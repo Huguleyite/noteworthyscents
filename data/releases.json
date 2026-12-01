@@ -1,10 +1,312 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-27",
+    "lastUpdated": "2026-12-01",
     "note": "Seeded with verified 2025–2026 releases. Weekly pipeline will prepend new entries automatically.",
-    "version": "5.0"
+    "version": "5.1"
   },
   "releases": [
+    {
+      "id": "oraculum-mio-dio-2026",
+      "name": "Mio Dio",
+      "house": "Oraculum",
+      "released": "2026-11",
+      "category": "U",
+      "family": "Fruity Oud Woody",
+      "notes": {
+        "top": [
+          "Saffron",
+          "Passion Fruit",
+          "Turkish Rose"
+        ],
+        "middle": [
+          "Benzoin",
+          "Oud",
+          "Patchouli"
+        ],
+        "base": [
+          "Leather",
+          "Ambergris",
+          "Akigalawood",
+          "Labdanum",
+          "Vanilla"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Mio-Dio-ORACULUM-26745.html"
+    },
+    {
+      "id": "roelen-aqua-ultra-2026",
+      "name": "Aqua Ultra",
+      "house": "Roelen",
+      "released": "2026-06",
+      "category": "U",
+      "family": "Fresh Aromatic Mineralic",
+      "notes": {
+        "top": [
+          "Sea Salt",
+          "Violet Leaf",
+          "Cardamom"
+        ],
+        "middle": [
+          "Vetiver",
+          "Iris"
+        ],
+        "base": [
+          "Ambrette Seed",
+          "Frankincense"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Roelen-Perfume-Added-Three-New-Fragrances-to-the-Line-Up-26733.html"
+    },
+    {
+      "id": "roelen-souk-2026",
+      "name": "Souk",
+      "house": "Roelen",
+      "released": "2026-10",
+      "category": "U",
+      "family": "Aromatic Earthy Patchouli",
+      "notes": {
+        "top": [
+          "Peppermint",
+          "Petrichor"
+        ],
+        "middle": [
+          "Herbs",
+          "Linden Blossom",
+          "Patchouli"
+        ],
+        "base": [
+          "Labdanum",
+          "Vetiver",
+          "Oakmoss"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Roelen-Perfume-Added-Three-New-Fragrances-to-the-Line-Up-26733.html"
+    },
+    {
+      "id": "roelen-touch-ln-cc-2026",
+      "name": "Touch (LN-CC collab)",
+      "house": "Roelen",
+      "released": "2026-10",
+      "category": "U",
+      "family": "Fresh Spicy Musky",
+      "notes": {
+        "top": [
+          "Grapefruit",
+          "Ginger"
+        ],
+        "middle": [
+          "Milk",
+          "Ylang Ylang",
+          "Sage"
+        ],
+        "base": [
+          "Frankincense",
+          "Musk"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Roelen-Perfume-Added-Three-New-Fragrances-to-the-Line-Up-26733.html"
+    },
+    {
+      "id": "henry-rose-london-1983-2026",
+      "name": "London 1983",
+      "house": "Henry Rose",
+      "released": "2026",
+      "category": "U",
+      "family": "Spicy Green Floral Woody",
+      "notes": {
+        "top": [
+          "Fig",
+          "Black Pepper"
+        ],
+        "middle": [
+          "Water Lily",
+          "Jasmine"
+        ],
+        "base": [
+          "Musk",
+          "Blonde Woods",
+          "Orcanox",
+          "Bourbon Vetiver"
+        ]
+      },
+      "source_url": "https://ifragranceofficial.com/perfumes/london-1983-henry-rose/"
+    },
+    {
+      "id": "the-7-virtues-strawberry-jam-2026",
+      "name": "Strawberry Jam",
+      "house": "The 7 Virtues",
+      "released": "2026",
+      "category": "U",
+      "family": "Sweet Fruity Powdery",
+      "notes": {
+        "top": [
+          "Nutty Pistachio"
+        ],
+        "middle": [
+          "Sun-Ripened Strawberry",
+          "Fresh Freesia"
+        ],
+        "base": [
+          "Sugared Raspberry",
+          "Whipped Vanilla Marshmallow",
+          "Warm Amber"
+        ]
+      },
+      "source_url": "https://ifragranceofficial.com/perfumes/strawberry-jam-the-7-virtues/"
+    },
+    {
+      "id": "french-avenue-sahara-extrait-2026",
+      "name": "Sahara Extrait",
+      "house": "French Avenue",
+      "released": "2026",
+      "category": "U",
+      "family": "Spicy Vanilla Amber",
+      "notes": {
+        "top": [
+          "Saffron",
+          "Cinnamon"
+        ],
+        "middle": [
+          "Tobacco",
+          "Vanilla"
+        ],
+        "base": [
+          "Amber",
+          "Patchouli"
+        ]
+      },
+      "source_url": "https://ifragranceofficial.com/perfumes/sahara-extrait-french-avenue/"
+    },
+    {
+      "id": "hormone-paris-ephorine-2026",
+      "name": "Ephorine",
+      "house": "Hormone Paris",
+      "released": "2026",
+      "category": "U",
+      "family": "Fresh Floral Gourmand",
+      "notes": {
+        "top": [
+          "Mandarin",
+          "Bergamot",
+          "Black Currant",
+          "Apple",
+          "Milky Notes"
+        ],
+        "middle": [
+          "Jasmine",
+          "Lily-of-the-Valley",
+          "Neroli",
+          "Rose",
+          "Heliotrope",
+          "Solar Notes"
+        ],
+        "base": [
+          "Musk",
+          "Tonka Bean",
+          "Patchouli",
+          "Amber",
+          "Vanilla",
+          "Sandalwood",
+          "Caramel"
+        ]
+      },
+      "source_url": "https://ifragranceofficial.com/perfumes/ephorine-hormone-paris/"
+    },
+    {
+      "id": "hormone-paris-adorine-2026",
+      "name": "Adorine",
+      "house": "Hormone Paris",
+      "released": "2026",
+      "category": "U",
+      "family": "Spicy Fruity Boozy Woody",
+      "notes": {
+        "top": [
+          "Mango",
+          "Cinnamon",
+          "Cardamom",
+          "Saffron",
+          "Cognac",
+          "Bergamot"
+        ],
+        "middle": [
+          "Rum",
+          "Cypriol",
+          "Caramel",
+          "Leather",
+          "Patchouli",
+          "Pimento",
+          "Nutmeg"
+        ],
+        "base": [
+          "Moss",
+          "Woody Notes",
+          "Ambroxan",
+          "Sandalwood",
+          "Musk",
+          "Cedarwood",
+          "Guaiac Wood",
+          "Cashmeran",
+          "Benzoin",
+          "Labdanum"
+        ]
+      },
+      "source_url": "https://ifragranceofficial.com/perfumes/adorine-hormone-paris/"
+    },
+    {
+      "id": "hormone-paris-serenine-2026",
+      "name": "Serenine",
+      "house": "Hormone Paris",
+      "released": "2026",
+      "category": "U",
+      "family": "Floral Ambery Fresh",
+      "notes": {
+        "top": [
+          "Mandarin",
+          "White Flowers"
+        ],
+        "middle": [
+          "Saffron",
+          "Lily-of-the-Valley",
+          "Caramel",
+          "Lavender"
+        ],
+        "base": [
+          "Musk",
+          "Tonka Bean",
+          "Vetiver",
+          "Amber",
+          "Vanilla"
+        ]
+      },
+      "source_url": "https://ifragranceofficial.com/perfumes/serenine-hormone-paris/"
+    },
+    {
+      "id": "banana-republic-peach-and-guaiacwood-2026",
+      "name": "Peach and Guaiacwood",
+      "house": "Banana Republic",
+      "released": "2026",
+      "category": "U",
+      "family": "Spicy Citrus Amber",
+      "notes": {
+        "top": [
+          "Bergamot",
+          "Orange",
+          "Cinnamon Bark"
+        ],
+        "middle": [
+          "Vanilla",
+          "Eucalyptus",
+          "Apple",
+          "Peach"
+        ],
+        "base": [
+          "Amber",
+          "Guaiac Wood",
+          "Musk"
+        ]
+      },
+      "source_url": "https://ifragranceofficial.com/perfumes/peach-and-guiacwood-banana-republic/"
+    },
     {
       "id": "french-avenue-haute-peche-2026",
       "name": "Haute Pêche",
