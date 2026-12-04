@@ -1,10 +1,138 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-01",
+    "lastUpdated": "2026-12-04",
     "note": "Seeded with verified 2025–2026 releases. Weekly pipeline will prepend new entries automatically.",
-    "version": "5.1"
+    "version": "5.2"
   },
   "releases": [
+    {
+      "id": "rabanne-phantom-rock-2026",
+      "name": "Phantom Rock",
+      "house": "Rabanne",
+      "released": "2026",
+      "category": "M",
+      "family": "Woody Fruity Aromatic",
+      "notes": {
+        "top": [
+          "Rhubarb Compote",
+          "Bergamot",
+          "Lemon Peel"
+        ],
+        "middle": [
+          "Fresh Eucalyptus",
+          "Lavender",
+          "Geranium"
+        ],
+        "base": [
+          "Toasted Sandalwood",
+          "Vanilla"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/RABANNE-Phantom-Rock-26770.html"
+    },
+    {
+      "id": "rabanne-fame-pink-2026",
+      "name": "Fame Pink",
+      "house": "Rabanne",
+      "released": "2026",
+      "category": "F",
+      "family": "Floral Fruity Musky",
+      "notes": {
+        "top": [
+          "Blackberry Jam",
+          "Raspberry",
+          "Pink Pepper"
+        ],
+        "middle": [
+          "Peony",
+          "Rose",
+          "Violet"
+        ],
+        "base": [
+          "Cotton Candy Musk",
+          "Ambrette",
+          "Sandalwood"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/RABANNE-Fame-Pink-26768.html"
+    },
+    {
+      "id": "pantheon-roma-galatea-2026",
+      "name": "Galatea",
+      "house": "Pantheon Roma",
+      "released": "2026",
+      "category": "F",
+      "family": "Floral Fruity Amber",
+      "notes": {
+        "top": [
+          "Pink Pepper",
+          "Green Mandarin",
+          "Apricot"
+        ],
+        "middle": [
+          "Orange Blossom",
+          "Magnolia",
+          "Apricot Blossom",
+          "Sambac Jasmine"
+        ],
+        "base": [
+          "Madagascar Vanilla",
+          "Amber",
+          "Velvet Musk"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Galatea-by-Pantheon-Roma-26743.html"
+    },
+    {
+      "id": "skylar-espresso-tini-2026",
+      "name": "Espresso Tini",
+      "house": "Skylar",
+      "released": "2026",
+      "category": "U",
+      "family": "Coffee Gourmand Woody",
+      "notes": {
+        "top": [
+          "Espresso Bean",
+          "Caramel",
+          "Almond Milk"
+        ],
+        "middle": [
+          "Cocoa Powder",
+          "Liquid Vanilla",
+          "Amaretto Accord"
+        ],
+        "base": [
+          "Sandalwood",
+          "Sweetened Amber",
+          "Cedarwood"
+        ]
+      },
+      "source_url": "https://ifragranceofficial.com/perfumes/espresso-tini-skylar/"
+    },
+    {
+      "id": "m-micallef-caramel-tatin-2026",
+      "name": "Caramel Tatin",
+      "house": "M.Micallef",
+      "released": "2026",
+      "category": "U",
+      "family": "Spicy Fruity Amber Gourmand",
+      "notes": {
+        "top": [
+          "Cinnamon",
+          "Vanilla"
+        ],
+        "middle": [
+          "Apple",
+          "Pear",
+          "Caramelized Accords"
+        ],
+        "base": [
+          "Marzipan",
+          "Sweet Accords"
+        ]
+      },
+      "source_url": "https://ifragranceofficial.com/perfumes/caramel-tatin-m-micallef/"
+    },
     {
       "id": "oraculum-mio-dio-2026",
       "name": "Mio Dio",
